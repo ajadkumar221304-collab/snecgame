@@ -1,0 +1,2 @@
+# snecgame
+palying snecgame 
